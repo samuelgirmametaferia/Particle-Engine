@@ -1,0 +1,11 @@
+{
+  "name": "particle-engine",
+  "version": "1.0.0",
+  "description": "High‑performance browser particle simulation with multi-track interactive tutorials, custom scripting, type-based physics, and optional metaball (\"blob\") rendering.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
